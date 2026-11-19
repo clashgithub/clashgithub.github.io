@@ -1,4 +1,4 @@
-# 11月12日→23M/S|2026年最新免费节点SSR节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点订阅链接地址，便宜机场推荐  更新时间 2026-11-12 08:24:22
+# 11月19日→22.4M/S|2026年最新免费节点Clash节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点订阅链接地址，便宜机场推荐  更新时间 2026-11-19 09:12:52
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashgithub.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashgithub.github.io/uploads/2026/11/0-20261112.yaml
-- https://clashgithub.github.io/uploads/2026/11/1-20261112.yaml
-- https://clashgithub.github.io/uploads/2026/11/2-20261112.yaml
-- https://clashgithub.github.io/uploads/2026/11/3-20261112.yaml
-- https://clashgithub.github.io/uploads/2026/11/4-20261112.yaml
+- https://clashgithub.github.io/uploads/2026/11/0-20261119.yaml
+- https://clashgithub.github.io/uploads/2026/11/1-20261119.yaml
+- https://clashgithub.github.io/uploads/2026/11/2-20261119.yaml
+- https://clashgithub.github.io/uploads/2026/11/3-20261119.yaml
+- https://clashgithub.github.io/uploads/2026/11/4-20261119.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashgithub.github.io/uploads/2026/11/0-20261112.txt
-- https://clashgithub.github.io/uploads/2026/11/1-20261112.txt
-- https://clashgithub.github.io/uploads/2026/11/2-20261112.txt
-- https://clashgithub.github.io/uploads/2026/11/3-20261112.txt
-- https://clashgithub.github.io/uploads/2026/11/4-20261112.txt
+- https://clashgithub.github.io/uploads/2026/11/0-20261119.txt
+- https://clashgithub.github.io/uploads/2026/11/1-20261119.txt
+- https://clashgithub.github.io/uploads/2026/11/2-20261119.txt
+- https://clashgithub.github.io/uploads/2026/11/3-20261119.txt
+- https://clashgithub.github.io/uploads/2026/11/4-20261119.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashgithub.github.io/uploads/2026/11/20261112.json
+- https://clashgithub.github.io/uploads/2026/11/20261119.json
 
 ## 更多Clash节点订阅 ：
 
